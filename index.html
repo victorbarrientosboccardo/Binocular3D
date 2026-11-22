@@ -17,63 +17,63 @@
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link href="fonts/fonts.css" rel="stylesheet">
 <style>
-/* Identidad según el Manual de Normas Gráficas del Ecosistema Invictum v2.4: base clara (crema, marfil, arena), navy solo en navegación,
+/* Identidad según el Manual de Normas Gráficas del Ecosistema Invictum v2.15: base clara (crema, marfil, arena), navy solo en navegación,
    banda de énfasis y pie; un único acento (amarillo Binocular3D) en rellenos con texto navy; titulares en Space Grotesk, cuerpo en DM Sans. */
 :root{--crema:#f8f6f2;--marfil:#fdfcf9;--arena:#efe9df;--piedra:#ddd5c6;--niebla:#e8eef4;--navy:#0d1b2a;--navy2:#14273b;--ink:#0d1b2a;--mut:#5b6672;--gris:#6b6b6b;
   --acc:#f2b705;--acc2:#ffcf3f;--acc100:#fdf3cd;--acc700:#7b6618;--line:#ddd5c6;--tit:'Space Grotesk','DM Sans',system-ui,sans-serif}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;position:relative;background:var(--crema);color:var(--ink);font:400 16px/1.65 'DM Sans',system-ui,-apple-system,Segoe UI,sans-serif}
+body{margin:0;position:relative;background:var(--marfil);color:var(--ink);font:400 16px/1.65 'DM Sans',system-ui,-apple-system,Segoe UI,sans-serif}
 a{color:inherit}
 .wrap{width:min(1160px,100% - 40px);margin:0 auto}
 header{position:sticky;top:0;z-index:5;background:var(--navy);border-bottom:3px solid var(--acc)}
 header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#f8f6f2}.brand img{width:34px;height:34px}
 .brand .wm{font:700 20px/1.1 var(--tit);letter-spacing:-.01em}.brand .wm b{color:var(--acc)}
-.brand small{display:block;font:500 .64rem/1.4 'DM Sans',sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#aebdcd;margin-top:2px}
+.brand small{display:block;font:500 .64rem/1.4 'DM Sans',sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#aebdcd;margin-top:2px}
 nav{display:flex;gap:22px;align-items:center}nav a{text-decoration:none;color:#c9d2dc;font-size:.8rem;font-weight:500}nav a:hover{color:#fff}
 .btn{display:inline-flex;align-items:center;gap:8px;background:var(--acc);color:var(--navy);border:1.5px solid var(--acc);border-radius:9px;padding:12px 18px;font:600 15px/1 var(--tit);text-decoration:none;white-space:nowrap}
 .btn:hover{background:var(--acc2);border-color:var(--acc2)}
-.btn.sec{background:var(--marfil);color:var(--navy);border-color:var(--navy)}.btn.sec:hover{background:var(--acc100)}
-.btn.ghost{background:transparent;color:var(--navy);border-color:var(--piedra)}.btn.ghost:hover{border-color:var(--navy)}
+.btn.sec{background:#fff;color:var(--navy);border-color:var(--navy)}.btn.sec:hover{background:var(--acc100)}
+.btn.ghost{background:transparent;color:var(--navy);border-color:var(--navy)}.btn.ghost:hover{background:var(--acc100)}
 .btn.sm{padding:9px 14px;font-size:14px}
 header .btn.sec{background:transparent;color:#f8f6f2;border-color:#6f87a1}header .btn.sec:hover{background:rgba(255,255,255,.08);border-color:#f8f6f2}
 .eyebrow{margin:0 0 12px;font:600 .74rem/1 'DM Sans',sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--acc700)}
-.hero{position:relative;overflow:hidden;padding:72px 0 56px;background:linear-gradient(180deg,var(--marfil) 0%,var(--crema) 100%);border-bottom:1px solid var(--line)}
+.hero{position:relative;overflow:hidden;padding:72px 0 56px;background:var(--marfil);border-bottom:1px solid var(--line)}
 .hero .wrap{display:grid;grid-template-columns:1fr 1.15fr;gap:48px;align-items:center}
 h1{font:700 clamp(34px,4.6vw,54px)/1.06 var(--tit);margin:0 0 18px;letter-spacing:-.02em}
-h1 em{font-style:normal;background:var(--acc);color:var(--navy);padding:0 .14em;border-radius:6px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
-.lead{font-size:18px;color:#2f4a66;margin:0 0 26px;max-width:34em}
+h1 em{font-style:normal}
+.lead{font-size:18px;color:var(--mut);margin:0 0 26px;max-width:34em}
 .cta{display:flex;gap:12px;flex-wrap:wrap}
 .note{margin-top:18px;font-size:13px;color:var(--gris)}
-.shot{border-radius:14px;overflow:hidden;border:1px solid var(--piedra);box-shadow:0 24px 60px rgba(13,27,42,.18);background:var(--navy)}
+.shot{border-radius:14px;overflow:hidden;border:1px solid var(--piedra);box-shadow:0 24px 60px rgba(13,27,42,.18);background:#fff}
 .shot img{display:block;width:100%;height:auto}
-section{padding:72px 0}section.alt{background:var(--arena);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+section{padding:72px 0}section.alt{background:var(--marfil);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 h2{font:700 clamp(26px,3vw,36px)/1.15 var(--tit);margin:0 0 14px;letter-spacing:-.015em}
-h3{font-family:var(--tit);font-weight:600}
+h3{font-family:var(--tit);font-weight:700}
 .sub{color:var(--mut);max-width:46em;margin:0 0 36px}
 .niv{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;counter-reset:n}
-.niv div{background:var(--acc100);border:1px solid #f3dc8e;border-radius:12px;padding:20px;position:relative}
-.niv div::before{counter-increment:n;content:counter(n);position:absolute;top:14px;right:14px;width:26px;height:26px;border-radius:7px;background:var(--navy);color:var(--acc);font:700 13px/26px var(--tit);text-align:center}
-.niv h3{margin:0 0 6px;font-size:18px}.niv p{margin:0;color:#4a4636;font-size:14.5px}
+.niv div{background:#fff;border:1px solid var(--line);border-top:3px solid var(--acc);border-radius:12px;padding:20px;position:relative}
+.niv div::before{counter-increment:n;content:counter(n);position:absolute;top:14px;right:14px;width:26px;height:26px;border-radius:7px;background:var(--acc);color:var(--navy);font:700 13px/26px var(--tit);text-align:center}
+.niv h3{margin:0 0 6px;font-size:18px}.niv p{margin:0;color:var(--mut);font-size:14.5px}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.card{background:var(--marfil);border:1px solid var(--line);border-top:3px solid var(--acc);border-radius:12px;padding:22px}
+.card{background:#fff;border:1px solid var(--line);border-top:3px solid var(--acc);border-radius:12px;padding:22px}
 .card h3{margin:0 0 8px;font-size:17.5px}.card p{margin:0;color:var(--mut);font-size:14.5px}
-.card.plus{border-top-color:var(--navy);background:var(--niebla)}
-.tag{display:inline-block;font:700 10.5px/1 var(--tit);letter-spacing:.08em;text-transform:uppercase;padding:5px 8px;border-radius:5px;margin-bottom:10px;background:var(--navy);color:var(--acc)}
+.card.plus{border-top-color:var(--acc);background:#fff}
+.tag{display:inline-block;font:700 10.5px/1 var(--tit);letter-spacing:.08em;text-transform:uppercase;padding:5px 8px;border-radius:5px;margin-bottom:10px;background:var(--acc);color:var(--navy)}
 .duo{display:grid;grid-template-columns:1fr 1fr;gap:20px}
 figure{margin:0}figcaption{color:var(--mut);font-size:13.5px;margin-top:10px}
-table{width:100%;border-collapse:separate;border-spacing:0;background:var(--marfil);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:15px}
-th,td{padding:12px 16px;border-bottom:1px solid var(--line);text-align:left}th{background:var(--navy);color:#f8f6f2;font:600 14px var(--tit)}
-td.c,th.c{text-align:center;width:150px}.si{color:var(--acc700);font-weight:700}.no{color:#8693a0}
+table{width:100%;border-collapse:separate;border-spacing:0;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:15px}
+th,td{padding:12px 16px;border-bottom:1px solid var(--line);text-align:left}th{background:#fff;color:var(--navy);font:700 14px var(--tit);border-bottom:2px solid var(--navy)}
+td.c,th.c{text-align:center;width:150px}.si{color:var(--acc700);font-weight:700}.si .ok{vertical-align:-3px}.no{color:var(--mut)}
 tr:last-child td{border-bottom:0}
 ol.pasos{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;counter-reset:p}
-ol.pasos li{background:var(--marfil);border:1px solid var(--line);border-radius:12px;padding:20px 20px 20px 62px;position:relative;color:var(--mut);font-size:14.5px}
+ol.pasos li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px 20px 20px 62px;position:relative;color:var(--mut);font-size:14.5px}
 ol.pasos li::before{counter-increment:p;content:counter(p);position:absolute;left:18px;top:18px;width:30px;height:30px;border-radius:50%;background:var(--acc);color:var(--navy);font:700 15px/30px var(--tit);text-align:center}
-ol.pasos b{color:var(--ink);display:block;margin-bottom:4px;font:600 15.5px var(--tit)}
-.demo-nota{color:var(--mut);font-size:14px;line-height:1.6;margin:0}.demo-nota a{color:var(--mut)}
+ol.pasos b{color:var(--ink);display:block;margin-bottom:4px;font:700 15.5px var(--tit)}
+.demo-nota{color:var(--mut);font-size:14px;line-height:1.6;margin:0}.demo-nota a{color:var(--acc700)}
 .final{text-align:center}.final .cta{justify-content:center}
-#piloto{background:var(--navy);color:#f8f6f2}#piloto .eyebrow{color:var(--acc)}#piloto .sub{color:#aebdcd}
+#piloto{background:var(--marfil);color:var(--ink);border-top:1px solid var(--line)}
 .piloto{text-align:center}.piloto h2{max-width:760px;margin-left:auto;margin-right:auto}.piloto .sub{margin-left:auto;margin-right:auto}.piloto .cta{justify-content:center}
 footer{background:var(--navy);border-top:3px solid var(--acc);padding:28px 0;color:#aebdcd;font-size:13px}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
@@ -81,7 +81,7 @@ footer img{height:22px;vertical-align:middle;margin-right:8px;opacity:.9}
 footer .ver{flex-basis:100%;text-align:right;font:500 11px 'DM Mono',monospace;letter-spacing:.04em;color:rgba(255,255,255,.28);user-select:none}
 @media (max-width:900px){.hero .wrap,.duo{grid-template-columns:1fr}.niv{grid-template-columns:1fr 1fr}.grid,ol.pasos{grid-template-columns:1fr}nav a:not(.btn){display:none}}
 .eqsel{margin:0 0 16px}.eqsel>span{display:block;font:600 13px var(--tit);color:var(--mut);margin-bottom:6px;letter-spacing:.02em}
-.eqsel .seg{display:inline-flex;border:2px solid var(--navy);border-radius:10px;overflow:hidden;background:var(--marfil)}
+.eqsel .seg{display:inline-flex;border:2px solid var(--navy);border-radius:10px;overflow:hidden;background:#fff}
 .eqsel button{font:600 14px var(--tit);border:0;background:transparent;color:var(--navy);padding:9px 16px;cursor:pointer}
 .eqsel button+button{border-left:2px solid var(--navy)}.eqsel button[aria-pressed=true]{background:var(--acc);color:var(--navy)}
 .eqsel button:focus-visible{outline:3px solid var(--navy);outline-offset:-3px}
@@ -108,7 +108,7 @@ footer .ver{flex-basis:100%;text-align:right;font:500 11px 'DM Mono',monospace;l
     <div>
       <p class="eyebrow">Equipos mineros en 3D</p>
       <h1>Del equipo completo a <em>cada pieza</em>, como en un mapa.</h1>
-      <p class="lead">Binocular3D lleva el manual de partes a un modelo 3D navegable, que se prepara para cada equipo a partir de su manual. Empiezas con la vista general y, al acercarte, aparecen los sistemas, los subconjuntos y cada número de parte. La versión Plus suma el consumo de repuestos y la confiabilidad de la flota sobre el mismo modelo.</p>
+      <p class="lead">Binocular3D lleva el manual de partes a un modelo 3D navegable, que se prepara para cada equipo a partir de su manual. Empiezas con la vista general y, al acercarte, aparecen los sistemas, los subconjuntos y cada pieza con su código de repuesto. La versión Plus suma el consumo de repuestos y la confiabilidad de la flota sobre el mismo modelo.</p>
       <div class="eqsel" role="group" aria-label="Camión de la demostración"><span>Camión a mostrar</span><div class="seg"><button type="button" data-eq="elec" aria-pressed="true">Diésel-eléctrico</button><button type="button" data-eq="mec" aria-pressed="false">Mecánico</button></div></div>
       <div class="cta">
         <a class="btn sec" href="acceso/" data-abrir>Abrir versión Estándar</a>
@@ -131,7 +131,7 @@ footer .ver{flex-basis:100%;text-align:right;font:500 11px 'DM Mono',monospace;l
       <div><h3>Equipo</h3><p>Vista general para girar, acercar y orientarse. La brújula indica el norte.</p></div>
       <div><h3>Sistemas</h3><p>Motor, propulsión o tren de potencia, hidráulico, frenos, eléctrico, cabina, tolva y más, con colores por sistema.</p></div>
       <div><h3>Subconjuntos</h3><p>Grupos del manual ubicados sobre el modelo, con sus láminas.</p></div>
-      <div><h3>Partes</h3><p>Número de parte, descripción y cantidad, listos para el carro de solicitud o una nota.</p></div>
+      <div><h3>Partes</h3><p>Código de repuesto, descripción y cantidad, listos para el carro de solicitud o una nota.</p></div>
     </div>
   </div>
 </section>
@@ -139,8 +139,8 @@ footer .ver{flex-basis:100%;text-align:right;font:500 11px 'DM Mono',monospace;l
 <section id="video" class="alt">
   <div class="wrap">
     <p class="eyebrow">Video</p>
-    <h2>Binocular3D en un minuto</h2>
-    <p class="sub">Del equipo completo a la pieza, y de ahí al gasto en repuestos y la confiabilidad de la flota.</p>
+    <h2>Binocular3D en un minuto y medio</h2>
+    <p class="sub">Del equipo completo a la pieza, y de ahí al gasto en repuestos, la confiabilidad de la flota y los reportes en PDF.</p>
     <p style="text-align:center;color:var(--mut);font-size:13.5px;margin-top:10px">Video sin sonido, grabado con la versión Plus de demostración: camión mecánico genérico y datos ficticios.</p>
     <div class="shot" style="max-width:980px;margin:26px auto 0"><video controls muted playsinline preload="metadata" poster="assets/video/binocular3d-mecanico.jpg" width="1280" height="720" style="display:block;width:100%;height:auto"><source src="assets/video/binocular3d-mecanico.mp4" type="video/mp4">Tu navegador no reproduce video.</video></div>
     <div class="cta" style="justify-content:center;margin-top:24px"><a class="btn" href="https://wa.me/56965945170?text=Hola%2C%20vi%20el%20video%20de%20Binocular3D%20y%20quiero%20m%C3%A1s%20informaci%C3%B3n" target="_blank" rel="noopener">Quiero verlo con mi equipo</a><a class="btn ghost" href="#piloto">Prueba piloto</a></div>
@@ -150,9 +150,9 @@ footer .ver{flex-basis:100%;text-align:right;font:500 11px 'DM Mono',monospace;l
   <div class="wrap">
     <p class="eyebrow">Funciones</p>
     <h2>Pensado para planificadores, bodegueros y mantenedores</h2>
-    <p class="sub">Estas funciones están en la versión Estándar, salvo las marcadas Plus (consumo y confiabilidad).</p>
+    <p class="sub">Estas funciones están en la versión Estándar, salvo las marcadas Plus (consumo, confiabilidad y reportes).</p>
     <div class="grid">
-      <div class="card"><h3>Drill-down 3D</h3><p>Rotación, zoom, cortes, despiece, aislamiento de ítems y búsqueda por número de parte.</p></div>
+      <div class="card"><h3>Drill-down 3D</h3><p>Rotación, zoom, cortes, despiece, aislamiento de ítems y búsqueda por código de repuesto.</p></div>
       <div class="card"><h3>Interiores navegables</h3><p>Entra a la cabina y a los gabinetes de control, auxiliar 24 V, frenos y parrillas de retardo del camión diésel-eléctrico (el mecánico incluye cabina y frenos), con cada componente identificado.</p></div>
       <div class="card"><h3>Recorridos y servicio</h3><p>Inspección guiada con lista de chequeo, puntos de servicio, flujo de energía o de potencia y luces del tablero.</p></div>
       <div class="card"><h3>Recetas de mantención</h3><p>Pautas y reparaciones que reúnen los repuestos necesarios y los agregan al carro de una vez.</p></div>
@@ -160,6 +160,7 @@ footer .ver{flex-basis:100%;text-align:right;font:500 11px 'DM Mono',monospace;l
       <div class="card"><h3>Importar listados de partes <small style="font-weight:500;color:var(--mut)">· en prueba</small></h3><p>Importación de listados de partes en PDF, con manuales que tu empresa esté autorizada a usar. El archivo se procesa en tu propio equipo.</p></div>
       <div class="card plus"><span class="tag">Plus</span><h3>Consumo de repuestos</h3><p>Gasto por camión, sistema y mes, con mapa de calor 3D sobre el modelo y alertas de consumo anómalo.</p></div>
       <div class="card plus"><span class="tag">Plus</span><h3>Confiabilidad</h3><p>Disponibilidad, MTBF, MTTR, Pareto de detenciones y vida de componentes (Weibull) por flota y por camión.</p></div>
+      <div class="card plus"><span class="tag">Plus</span><h3>Reportes en PDF</h3><p>Informe técnico de confiabilidad e informe mensual de gestión en formato de presentación, con el período, la flota y los supuestos que elijas, para descargar o enviar por WhatsApp o correo.</p></div>
       <div class="card"><h3>Solicitud en PDF</h3><p>El carro entrega un PDF con el listado de repuestos y las láminas con cada repuesto destacado, para descargar y enviar por correo o WhatsApp (se adjunta el PDF).</p></div>
     </div>
   </div>
@@ -176,15 +177,16 @@ footer .ver{flex-basis:100%;text-align:right;font:500 11px 'DM Mono',monospace;l
   <div class="wrap">
     <p class="eyebrow">Versiones</p>
     <h2>Estándar y Plus</h2>
-    <p class="sub">La versión Plus incluye todo lo de la Estándar y agrega la gestión de consumo y confiabilidad.</p>
+    <p class="sub">La versión Plus incluye todo lo de la Estándar y agrega la gestión de consumo y confiabilidad, y los reportes en PDF.</p>
     <table>
       <thead><tr><th>Función</th><th class="c">Estándar</th><th class="c">Plus</th></tr></thead>
       <tbody>
-        <tr><td>Visor 3D con drill-down, cortes, despiece y búsqueda</td><td class="c si">✓</td><td class="c si">✓</td></tr>
-        <tr><td>Interiores, recorridos, recetas, misiones y modo caminar</td><td class="c si">✓</td><td class="c si">✓</td></tr>
-        <tr><td>Importar listados de partes (en prueba), carro con solicitud en PDF y notas</td><td class="c si">✓</td><td class="c si">✓</td></tr>
-        <tr><td>Consumo de repuestos y mapa de calor 3D</td><td class="c no">—</td><td class="c si">✓</td></tr>
-        <tr><td>Confiabilidad: MTBF, MTTR, Pareto y Weibull</td><td class="c no">—</td><td class="c si">✓</td></tr>
+        <tr><td>Visor 3D con drill-down, cortes, despiece y búsqueda</td><td class="c si"><svg class="ok" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Incluido"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></td><td class="c si"><svg class="ok" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Incluido"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></td></tr>
+        <tr><td>Interiores, recorridos, recetas, misiones y modo caminar</td><td class="c si"><svg class="ok" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Incluido"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></td><td class="c si"><svg class="ok" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Incluido"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></td></tr>
+        <tr><td>Importar listados de partes (en prueba), carro con solicitud en PDF y notas</td><td class="c si"><svg class="ok" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Incluido"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></td><td class="c si"><svg class="ok" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Incluido"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></td></tr>
+        <tr><td>Consumo de repuestos y mapa de calor 3D</td><td class="c no">—</td><td class="c si"><svg class="ok" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Incluido"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></td></tr>
+        <tr><td>Confiabilidad: MTBF, MTTR, Pareto y Weibull</td><td class="c no">—</td><td class="c si"><svg class="ok" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Incluido"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></td></tr>
+        <tr><td>Reportes en PDF: informe técnico y mensual</td><td class="c no">—</td><td class="c si"><svg class="ok" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Incluido"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></td></tr>
       </tbody>
     </table>
   </div>
@@ -197,7 +199,7 @@ footer .ver{flex-basis:100%;text-align:right;font:500 11px 'DM Mono',monospace;l
     <ol class="pasos" style="margin-top:28px">
       <li><b>Abre el visor</b>Funciona en Chrome o Edge actualizados, en computador o tablet; en Safari está en prueba.</li>
       <li><b>Acércate</b>Arrastra para girar y usa la rueda o los botones + y − para cambiar de nivel: equipo, sistemas, subconjuntos y partes.</li>
-      <li><b>Haz clic</b>Selecciona una pieza para ver su número de parte, o abre las pestañas Consumo y Confiab. para ver la flota (versión Plus).</li>
+      <li><b>Haz clic</b>Selecciona una pieza para ver su código de repuesto, o abre las pestañas Consumo y Confiab. para ver la flota (versión Plus).</li>
     </ol>
   </div>
 </section>
@@ -211,12 +213,12 @@ footer .ver{flex-basis:100%;text-align:right;font:500 11px 'DM Mono',monospace;l
   </div>
 </section>
 
-<div class="wrap" style="padding:36px 0"><p class="demo-nota">Datos de demostración. Los equipos son dos camiones mineros genéricos (diésel-eléctrico y mecánico). Los números de parte, las láminas y los datos de consumo y confiabilidad son ficticios y no corresponden a ningún fabricante ni a ninguna faena. La versión Plus usa un catálogo de demostración ampliado (aproximadamente 453 subconjuntos y 6.800 ítems en el camión diésel-eléctrico; aproximadamente 681 subconjuntos y 12.800 ítems en el mecánico), también ficticio, para mostrar cómo se comporta el visor con catálogos de tamaño real. Binocular3D no está afiliado a ningún fabricante de equipos.</p></div>
+<div class="wrap" style="padding:36px 0"><p class="demo-nota">Datos de demostración. Los equipos son dos camiones mineros genéricos (diésel-eléctrico y mecánico). Los códigos de repuesto, las láminas y los datos de consumo y confiabilidad son ficticios y no corresponden a ningún fabricante ni a ninguna faena. La versión Plus usa un catálogo de demostración ampliado (aproximadamente 453 subconjuntos y 6.800 ítems en el camión diésel-eléctrico; aproximadamente 681 subconjuntos y 12.800 ítems en el mecánico), también ficticio, para mostrar cómo se comporta el visor con catálogos de tamaño real. Binocular3D no está afiliado a ningún fabricante de equipos.</p></div>
 <footer>
   <div class="wrap">
     <span><img src="assets/favicon.svg" alt="">© 2026 BINOCULAR3D · Copiapó, Chile</span>
     <span><a href="privacidad.html">Privacidad</a> · <a href="terminos.html">Términos de uso</a> · <a href="licencias.txt">Licencias</a> · Demostración con equipos genéricos y datos ficticios</span>
-    <span class="ver" aria-label="Versión del sitio">v2.29.1, 15.11.26</span>
+    <span class="ver" aria-label="Versión del sitio">v2.37.0, 21.11.26</span>
   </div>
 </footer>
 <script>(function(){var eq='elec';try{if(localStorage.getItem('b3d.var')==='mec')eq='mec'}catch(e){}
